@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b12;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #151522;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    color: #a855f7;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+
+.hero {
+    min-height: 380px;
+    background: linear-gradient(90deg, #170b2c, #35105c);
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #9333ea;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+section {
+    padding: 55px 8%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #c084fc;
+}
+
+.games-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.game {
+    background: #191925;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.game:hover {
+    transform: translateY(-7px);
+}
+
+.game img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.game h3 {
+    padding: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #191925;
+}
+
+th, td {
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background: #7025b5;
+}
+
+tr:hover {
+    background: #252536;
+}
+
+.about {
+    text-align: center;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: auto;
+}
+
+footer {
+    background: #151522;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 12px 5px;
+    }
+}
